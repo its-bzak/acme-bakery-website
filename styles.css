@@ -96,3 +96,55 @@ address {
 a {
     color: var(--crust);
 }
+
+nav a {
+    margin-left: 1rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    color: var(--crust);
+    font-weight: 600;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    border-radius: 0.4rem;
+    background: var(--crust);
+    color: var(--paper);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+}
+
+.menu-item {
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    background: #fff;
+}
+
+.menu-item h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.05rem;
+}
+
+.menu-item .description {
+    color: var(--muted);
+    margin: 0 0 0.5rem;
+}
+
+.menu-item .price {
+    font-weight: 700;
+    margin: 0;
+}
