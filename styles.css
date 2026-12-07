@@ -55,3 +55,44 @@ main,
     font-size: 0.875rem;
     border-top: 1px solid var(--line);
 }
+
+h2 {
+    font-size: 1.25rem;
+    margin: 0 0 0.75rem;
+}
+
+.columns {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    padding-bottom: 2rem;
+}
+
+.hours {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.hours th,
+.hours td {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+
+.hours th {
+    font-weight: 500;
+}
+
+.note {
+    color: var(--muted);
+}
+
+address {
+    font-style: normal;
+    margin-bottom: 0.75rem;
+}
+
+a {
+    color: var(--crust);
+}
