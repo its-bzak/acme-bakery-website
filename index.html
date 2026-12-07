@@ -3,7 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Acme Bakery</title>
+    <title>Acme Bakery: bread, pastries and cakes in Riverton</title>
+    <meta name="description" content="A neighbourhood bakery on Market Street, Riverton. Fresh bread, pastries and cakes every morning.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,9 +15,34 @@
     <main>
         <section class="hero">
             <h1>Acme Bakery</h1>
-            <p class="tagline">Bread, pastries and cakes, baked every morning.</p>
-            <p>Our new website is on its way.</p>
+            <p class="tagline">Bread, pastries and cakes, baked every morning on Market Street.</p>
         </section>
+
+        <div class="columns">
+            <section aria-labelledby="hours-heading">
+                <h2 id="hours-heading">Opening hours</h2>
+                <table class="hours">
+                    <tbody>
+                        <tr><th scope="row">Monday</th><td>Closed</td></tr>
+                        <tr><th scope="row">Tuesday to Friday</th><td>7 am to 6 pm</td></tr>
+                        <tr><th scope="row">Saturday</th><td>7 am to 4 pm</td></tr>
+                        <tr><th scope="row">Sunday</th><td>8 am to 1 pm</td></tr>
+                    </tbody>
+                </table>
+                <p class="note">The bread is out of the oven by 7:30. Come early on Saturdays: the croissants go fast.</p>
+            </section>
+
+            <section aria-labelledby="visit-heading">
+                <h2 id="visit-heading">Find us</h2>
+                <address>
+                    Acme Bakery<br>
+                    48 Market Street<br>
+                    Riverton
+                </address>
+                <p>Two doors down from the library. There's free parking behind the shop, through the archway on Mill Lane, and the number 4 bus stops right outside.</p>
+                <p><a href="tel:+15550104477">(555) 010-4477</a></p>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">
