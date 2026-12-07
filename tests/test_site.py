@@ -95,6 +95,9 @@ class EveryPage(unittest.TestCase):
             with self.subTest(page=path.name):
                 self.assertEqual(Page(path).images_without_alt, 0)
 
+    def test_the_menu_lists_breads_pastries_and_cakes(self) -> None:
+        self.assertGreaterEqual(len(Page(SITE / "menu.html").menu_items), 12)
+
     def test_menu_items_have_a_name_and_a_price(self) -> None:
         for path in PAGES:
             for item in Page(path).menu_items:
