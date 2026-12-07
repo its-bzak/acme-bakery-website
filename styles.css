@@ -144,6 +144,12 @@ nav a[aria-current="page"] {
     margin: 0 0 0.5rem;
 }
 
+.menu-item .allergens {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 0 0 0.5rem;
+}
+
 .menu-item .price {
     font-weight: 700;
     margin: 0;

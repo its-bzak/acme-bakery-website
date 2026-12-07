@@ -13,8 +13,9 @@ SITE = Path(__file__).resolve().parent.parent
 PAGES = sorted(SITE.glob("*.html"))
 
 # A menu item's fields: elements with these classes inside a .menu-item.
-MENU_FIELDS = ("name", "price")
+MENU_FIELDS = ("name", "price", "allergens")
 PRICE = re.compile(r"\$\d+\.\d{2}")
+ALLERGENS = re.compile(r"Contains: [a-z(), ]+\.")
 
 
 class Page(HTMLParser):
@@ -98,12 +99,13 @@ class EveryPage(unittest.TestCase):
     def test_the_menu_lists_breads_pastries_and_cakes(self) -> None:
         self.assertGreaterEqual(len(Page(SITE / "menu.html").menu_items), 12)
 
-    def test_menu_items_have_a_name_and_a_price(self) -> None:
+    def test_menu_items_have_a_name_a_price_and_their_allergens(self) -> None:
         for path in PAGES:
             for item in Page(path).menu_items:
                 with self.subTest(page=path.name, item=item.get("name")):
                     self.assertTrue(item.get("name", "").strip(), "a menu item without a name")
                     self.assertRegex(item.get("price", "").strip(), f"^{PRICE.pattern}$")
+                    self.assertRegex(item.get("allergens", "").strip(), f"^{ALLERGENS.pattern}$")
 
 
 if __name__ == "__main__":
